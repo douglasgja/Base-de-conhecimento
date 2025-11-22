@@ -19,6 +19,11 @@
     --lang-color-6: #8be9fd; /* Ciano (Go) */
     --lang-color-7: #ffb86c; /* Laranja (Rust) */
     --lang-color-8: #8be9fd; /* Ciano (TypeScript) */
+    --lang-color-9: #ff9f43;  /* Laranja (Swift) */
+    --lang-color-10: #747d8c; /* Cinza Azulado (Kotlin) */
+    --lang-color-11: #ff6b81; /* Vermelho Rosado (Ruby) */
+    --lang-color-12: #487eb0; /* Azul Aço (C++) */
+    --lang-color-13: #00d2d3; /* Turquesa (Dart) */
 }
 
 body.light-mode {
@@ -79,6 +84,36 @@ header h1 {
     box-shadow: inset -2px -2px 0px 0px var(--tertiary-color);
 }
 
+.controls-container {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filter-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.filter-container label {
+    font-size: 0.8rem;
+    color: var(--secondary-color);
+}
+
+.filter-container select {
+    padding: 0.75rem;
+    border: 2px solid var(--secondary-color);
+    background: var(--bg-color);
+    font-family: inherit;
+    font-size: 0.8rem;
+    color: var(--secondary-color);
+    box-shadow: inset -3px -3px 0px 0px var(--tertiary-color);
+    cursor: pointer;
+}
+
 .search-container input {
     padding: 0.75rem 1rem;
     border: 2px solid var(--secondary-color);
@@ -109,12 +144,27 @@ main {
     height: auto; /* Altura se ajusta ao conteúdo */
 }
 
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 article {
     background: var(--bg-color);
     padding: 1.5rem;
     margin-bottom: 1.25rem; /* Adiciona uma margem na parte inferior para separar os artigos */
     border: 2px solid var(--border-color);
     box-shadow: 4px 4px 0px 0px var(--border-color);
+}
+
+article.hidden {
+    opacity: 0;
 }
 
 article:hover {
@@ -147,6 +197,11 @@ article.color-5 { --lang-color: var(--lang-color-5); }
 article.color-6 { --lang-color: var(--lang-color-6); }
 article.color-7 { --lang-color: var(--lang-color-7); }
 article.color-8 { --lang-color: var(--lang-color-8); }
+article.color-9 { --lang-color: var(--lang-color-9); }
+article.color-10 { --lang-color: var(--lang-color-10); }
+article.color-11 { --lang-color: var(--lang-color-11); }
+article.color-12 { --lang-color: var(--lang-color-12); }
+article.color-13 { --lang-color: var(--lang-color-13); }
 
 article p strong {
     color: var(--tertiary-color); /* Define a cor para o texto em negrito (tag <strong>) */
@@ -194,6 +249,32 @@ article a:hover {
     color: var(--primary-color); /* Muda a cor do link quando o mouse está sobre ele */
 }
 
+#back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99;
+    width: 50px;
+    height: 50px;
+    background-color: var(--bg-color);
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    box-shadow: inset -2px -2px 0px 0px var(--tertiary-color);
+    font-family: "Press Start 2P", cursive;
+    font-size: 1.5rem;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.3s, visibility 0.3s, transform 0.3s;
+}
+
+#back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
 @media (max-width: 768px) {
     header { /* Inicia um bloco de regras para telas com largura máxima de 768px (tablets, celulares em paisagem) */
         flex-direction: column; /* Organiza os itens do cabeçalho em uma coluna vertical */
@@ -203,6 +284,11 @@ article a:hover {
     header h1 { /* Estiliza o h1 dentro do header em telas menores */
         text-align: center; /* Centraliza o texto do título */
         margin-bottom: 1rem; /* Adiciona uma margem inferior para separar do campo de busca */
+    }
+
+    .controls-container {
+        flex-direction: column;
+        gap: 1rem;
     }
 
     .search-container input { /* Estiliza o campo de busca em telas menores */

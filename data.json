@@ -102,5 +102,45 @@
     "icone": "🎯",
     "link documentação": "https://dart.dev/guides",
     "categorias": ["mobile", "front-end", "web"]
+  },
+  {
+    "nome": "Scala",
+    "descrição": "Scala é uma linguagem moderna que combina programação orientada a objetos e funcional. Roda na JVM e é muito usada em Big Data.",
+    "ano": "2004",
+    "icone": "🚀",
+    "link documentação": "https://docs.scala-lang.org/",
+    "categorias": ["back-end", "data-science", "functional"]
+  },
+  {
+    "nome": "R",
+    "descrição": "R é uma linguagem e ambiente de software livre para computação estatística e gráficos. É a escolha principal para análise de dados e estatística.",
+    "ano": "1993",
+    "icone": "📊",
+    "link documentação": "https://www.r-project.org/other-docs.html",
+    "categorias": ["data-science", "statistics"]
+  },
+  {
+    "nome": "Lua",
+    "descrição": "Lua é uma linguagem de script leve, poderosa e embutível, projetada para expandir aplicações. É muito popular no desenvolvimento de jogos.",
+    "ano": "1993",
+    "icone": "🌕",
+    "link documentação": "https://www.lua.org/docs.html",
+    "categorias": ["scripting", "game-dev"]
+  },
+  {
+    "nome": "Haskell",
+    "descrição": "Haskell é uma linguagem de programação puramente funcional, de propósito geral, com tipagem estática e avaliação preguiçosa (lazy evaluation).",
+    "ano": "1990",
+    "icone": "📚",
+    "link documentação": "https://www.haskell.org/documentation/",
+    "categorias": ["functional", "academic"]
+  },
+  {
+    "nome": "Elixir",
+    "descrição": "Elixir é uma linguagem funcional e concorrente que roda na máquina virtual Erlang (BEAM), ideal para aplicações escaláveis e de baixa latência.",
+    "ano": "2012",
+    "icone": "💧",
+    "link documentação": "https://elixir-lang.org/docs.html",
+    "categorias": ["back-end", "web", "functional"]
   }
 ] 

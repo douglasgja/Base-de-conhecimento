@@ -13,8 +13,16 @@
 
     <header>
         <h1>&lt;Base_de_Conhecimento/&gt;</h1>
-        <div class="search-container">
-            <input type="text" id="search-input" placeholder="Buscar tecnologia...">
+        <div class="controls-container">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Buscar tecnologia...">
+            </div>
+            <div class="filter-container">
+                <label for="category-filter">Filtrar:</label>
+                <select id="category-filter">
+                    <option value="all">Todas</option>
+                </select>
+            </div>
         </div>
         <button id="theme-toggle" title="Alternar tema">[-]</button>
     </header>
@@ -35,6 +43,13 @@
         </ul>
     </footer>
 
-    <script src="Script.js"></script>
+    <!-- Botão para voltar ao topo -->
+    <button id="back-to-top" title="Voltar ao Topo">^</button>
+
+    <!-- Pré-carrega os arquivos de áudio para uma resposta instantânea -->
+    <audio id="audio-click" src="sounds/click.wav" preload="auto"></audio>
+    <audio id="audio-hover" src="sounds/hover.wav" preload="auto"></audio>
+
+    <script src="Script.js" defer></script>
 </body>
 </html>
