@@ -24,6 +24,11 @@
     --lang-color-11: #ff6b81; /* Vermelho Rosado (Ruby) */
     --lang-color-12: #487eb0; /* Azul Aço (C++) */
     --lang-color-13: #00d2d3; /* Turquesa (Dart) */
+    --lang-color-14: #c23616; /* Vermelho (Scala) */
+    --lang-color-15: #192a56; /* Azul Escuro (R) */
+    --lang-color-16: #f5f6fa; /* Branco Neve (Lua) */
+    --lang-color-17: #40407a; /* Roxo Profundo (Haskell) */
+    --lang-color-18: #6c5ce7; /* Roxo Vibrante (Elixir) */
 }
 
 body.light-mode {
@@ -202,6 +207,11 @@ article.color-10 { --lang-color: var(--lang-color-10); }
 article.color-11 { --lang-color: var(--lang-color-11); }
 article.color-12 { --lang-color: var(--lang-color-12); }
 article.color-13 { --lang-color: var(--lang-color-13); }
+article.color-14 { --lang-color: var(--lang-color-14); }
+article.color-15 { --lang-color: var(--lang-color-15); }
+article.color-16 { --lang-color: var(--lang-color-16); }
+article.color-17 { --lang-color: var(--lang-color-17); }
+article.color-18 { --lang-color: var(--lang-color-18); }
 
 article p strong {
     color: var(--tertiary-color); /* Define a cor para o texto em negrito (tag <strong>) */

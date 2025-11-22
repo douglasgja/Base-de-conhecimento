@@ -21,7 +21,6 @@ document.addEventListener('DOMContentLoaded', () => {
       'kotlin': 'color-10',
       'ruby': 'color-11',
       'c++': 'color-12',
-      'dart': 'color-13'
       'dart': 'color-13',
       'scala': 'color-14',
       'r': 'color-15',
