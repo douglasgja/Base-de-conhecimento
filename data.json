@@ -1,0 +1,106 @@
+[
+  {
+    "nome": "JavaScript",
+    "descrição": "O JavaScript é uma linguagem de programação interpretada de alto nível.",
+    "ano": "1995",
+    "icone": "📜",
+    "link documentação": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/",
+    "categorias": ["front-end", "back-end"]
+  },
+  {
+    "nome": "Python",
+    "descrição": "Python é uma linguagem de programação de alto nível, interpretada, de script, imperativa e orientada a objetos.",
+    "ano": "1991",
+    "icone": "🐍",
+    "link documentação": "https://docs.python.org/3/",
+    "categorias": ["back-end", "data-science"]
+  },
+  {
+    "nome": "Java",
+    "descrição": "Java é uma linguagem de programação orientada a objetos e que é uma das linguagens mais usadas no mundo.",
+    "ano": "1995",
+    "icone": "☕",
+    "link documentação": "https://docs.oracle.com/en/java/",
+    "categorias": ["back-end", "mobile"]
+  },
+  {
+    "nome": "C#",
+    "descrição": "C# é uma linguagem de programação, multiparadigma, de tipagem forte, desenvolvida pela Microsoft como parte da plataforma .NET.",
+    "ano": "2000",
+    "icone": "🔷",
+    "link documentação": "https://learn.microsoft.com/pt-br/dotnet/csharp/",
+    "categorias": ["back-end", "game-dev"]
+  },
+  {
+    "nome": "PHP",
+    "descrição": "PHP é uma linguagem de script de uso geral, especialmente adequada para o desenvolvimento web e que pode ser embutida no HTML.",
+    "ano": "1994",
+    "icone": "🐘",
+    "link documentação": "https://www.php.net/manual/pt_BR/",
+    "categorias": ["back-end"]
+  },
+  {
+    "nome": "Go",
+    "descrição": "Go (ou Golang) é uma linguagem de programação de código aberto desenvolvida pelo Google. É compilada, concorrente e tem coleta de lixo.",
+    "ano": "2009",
+    "icone": "🐹",
+    "link documentação": "https://go.dev/doc/",
+    "categorias": ["back-end", "cloud", "systems"]
+  },
+  {
+    "nome": "Rust",
+    "descrição": "Rust é uma linguagem de programação multiparadigma focada em segurança e desempenho, especialmente segurança de memória.",
+    "ano": "2010",
+    "icone": "🦀",
+    "link documentação": "https://www.rust-lang.org/pt-BR/learn",
+    "categorias": ["systems", "back-end"]
+  },
+  {
+    "nome": "TypeScript",
+    "descrição": "TypeScript é um superconjunto de JavaScript que adiciona tipagem estática opcional à linguagem. Desenvolvido pela Microsoft.",
+    "ano": "2012",
+    "icone": "📘",
+    "link documentação": "https://www.typescriptlang.org/docs/",
+    "categorias": ["front-end", "back-end"]
+  },
+  {
+    "nome": "Swift",
+    "descrição": "Swift é uma linguagem de programação poderosa e intuitiva criada pela Apple para construir apps para iOS, Mac, Apple TV e Apple Watch.",
+    "ano": "2014",
+    "icone": "🐦",
+    "link documentação": "https://developer.apple.com/swift/documentation/",
+    "categorias": ["mobile", "ios", "systems"]
+  },
+  {
+    "nome": "Kotlin",
+    "descrição": "Kotlin é uma linguagem moderna e estaticamente tipada, desenvolvida pela JetBrains. É a linguagem preferida para desenvolvimento Android.",
+    "ano": "2011",
+    "icone": "🤖",
+    "link documentação": "https://kotlinlang.org/docs/home.html",
+    "categorias": ["mobile", "android", "back-end"]
+  },
+  {
+    "nome": "Ruby",
+    "descrição": "Ruby é uma linguagem de programação dinâmica, de código aberto, com foco na simplicidade e produtividade, famosa pelo framework Ruby on Rails.",
+    "ano": "1995",
+    "icone": "💎",
+    "link documentação": "https://www.ruby-lang.org/pt/documentation/",
+    "categorias": ["back-end", "web"]
+  },
+  {
+    "nome": "C++",
+    "descrição": "C++ é uma linguagem de programação de propósito geral, compilada e multiparadigma. É amplamente utilizada para software de sistema e jogos.",
+    "ano": "1985",
+    "icone": "⚙️",
+    "link documentação": "https://isocpp.org/get-started",
+    "categorias": ["systems", "game-dev", "high-performance"]
+  },
+  {
+    "nome": "Dart",
+    "descrição": "Dart é uma linguagem otimizada para clientes para criar aplicativos rápidos em qualquer plataforma, sendo a base do framework Flutter.",
+    "ano": "2011",
+    "icone": "🎯",
+    "link documentação": "https://dart.dev/guides",
+    "categorias": ["mobile", "front-end", "web"]
+  }
+] 

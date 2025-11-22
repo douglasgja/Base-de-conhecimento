@@ -1,0 +1,235 @@
+* {
+    box-sizing: border-box; /* Garante que padding e borda não aumentem o tamanho total do elemento */
+}
+
+:root {
+    /* Tema Escuro (Padrão) - Paleta Retrô */
+    --primary-color: #ff79c6; /* Rosa */
+    --secondary-color: #f8f8f2; /* Branco */
+    --tertiary-color: #6272a4; /* Cinza/Azul */
+    --bg-color: #282a36;      /* Fundo Escuro */
+    --border-color: #44475a;  /* Borda */
+
+    /* Cores para as linguagens */
+    --lang-color-1: #f1fa8c; /* Amarelo (JS) */
+    --lang-color-2: #50fa7b; /* Verde (Python) */
+    --lang-color-3: #ffb86c; /* Laranja (Java) */
+    --lang-color-4: #bd93f9; /* Roxo (C#) */
+    --lang-color-5: #ff5555; /* Vermelho (PHP) */
+    --lang-color-6: #8be9fd; /* Ciano (Go) */
+    --lang-color-7: #ffb86c; /* Laranja (Rust) */
+    --lang-color-8: #8be9fd; /* Ciano (TypeScript) */
+}
+
+body.light-mode {
+    /* Tema Claro - Paleta Retrô */
+    --primary-color: #d70077;
+    --secondary-color: #2e2e2e;
+    --tertiary-color: #8e8e8e;
+    --bg-color: #f4f4f4;
+    --border-color: #cccccc;
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do corpo da página */
+    background: var(--bg-color); /* Aplica a cor de fundo usando a variável --bg-color */
+    color: var(--secondary-color); /* Define a cor do texto padrão usando a variável --secondary-color */
+    font-family: "Press Start 2P", cursive; /* Define a família da fonte para Pixel Art */
+    /* Melhora a renderização da fonte pixelada */
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: grayscale;
+    image-rendering: pixelated;
+}
+
+header {
+    padding: 2rem 1rem; /* Define o espaçamento interno (2rem em cima/baixo, 1rem nos lados) */
+    display: flex; /* Ativa o layout flexbox para alinhar os itens internos */
+    align-items: center; /* Alinha os itens filhos verticalmente ao centro */
+    justify-content: space-around; /* Distribui os itens filhos com espaço igual ao redor deles */
+    position: sticky; /* Faz o cabeçalho "grudar" no topo da tela ao rolar */
+    top: 0; /* Define a posição do cabeçalho no topo da viewport quando sticky */
+    background: var(--border-color); /* Define a cor de fundo do cabeçalho */
+    z-index: 10; /* Garante que o cabeçalho fique acima de outros elementos na página */
+    border-bottom: 1px solid var(--bg-color); /* Adiciona uma linha sutil na parte inferior do cabeçalho */
+    gap: 1rem; /* Define um espaçamento de 1rem entre os itens flex do cabeçalho */
+}
+
+header h1 {
+    font-size: 1.5rem; /* Define o tamanho da fonte do título */
+    margin: 0; /* Remove qualquer margem externa do título */
+    white-space: nowrap; /* Impede que o texto do título quebre em várias linhas */
+    color: var(--primary-color);
+    text-shadow: 2px 2px var(--bg-color);
+}
+
+#theme-toggle {
+    background: none;
+    border: none;
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-color);
+    border: 2px solid var(--secondary-color);
+    box-shadow: inset -2px -2px 0px 0px var(--tertiary-color);
+}
+
+.search-container input {
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--secondary-color);
+    background: var(--bg-color); /* Define a cor de fundo do campo de texto */
+    font-family: inherit; /* Faz o campo de texto herdar a fonte do elemento pai */
+    font-size: 1rem;
+    width: 30rem;
+    color: var(--secondary-color); /* Define a cor do texto que será digitado */
+    box-shadow: inset -3px -3px 0px 0px var(--tertiary-color);
+}
+
+.search-container input::placeholder {
+    font-size: 1rem;
+    color: var(--tertiary-color); /* Define a cor do texto do placeholder */
+    font-family: inherit;
+}
+
+.search-container input:focus {
+    outline: none; /* Remove a linha de contorno padrão que o navegador adiciona ao focar */
+    border-color: var(--primary-color);
+}
+
+main {
+    overflow-y: scroll; /* Adiciona uma barra de rolagem vertical se o conteúdo for maior que a área visível */
+    max-width: 80rem; /* Define a largura máxima para o conteúdo principal */
+    margin: 0 auto; /* Centraliza o conteúdo principal na página horizontalmente */
+    padding: 2rem 1rem;
+    height: auto; /* Altura se ajusta ao conteúdo */
+}
+
+article {
+    background: var(--bg-color);
+    padding: 1.5rem;
+    margin-bottom: 1.25rem; /* Adiciona uma margem na parte inferior para separar os artigos */
+    border: 2px solid var(--border-color);
+    box-shadow: 4px 4px 0px 0px var(--border-color);
+}
+
+article:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px var(--border-color);
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" para indicar que é interativo */
+}
+
+article h2 {
+    margin-top: 0; /* Remove a margem do topo do título do artigo */
+    font-size: 1.2rem;
+    margin-bottom: 0.25rem; /* Adiciona uma pequena margem inferior ao título */
+    color: var(--lang-color, var(--primary-color)); /* Usa a cor da linguagem ou a cor primária como padrão */
+}
+
+article p {
+    margin: 1rem 0;
+    line-height: 1.5;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem; /* Adiciona uma margem na parte inferior do parágrafo */
+    color: var(--secondary-color); /* Define a cor do texto do parágrafo */
+}
+
+/* Aplicando as cores específicas para cada linguagem */
+article.color-1 { --lang-color: var(--lang-color-1); }
+article.color-2 { --lang-color: var(--lang-color-2); }
+article.color-3 { --lang-color: var(--lang-color-3); }
+article.color-4 { --lang-color: var(--lang-color-4); }
+article.color-5 { --lang-color: var(--lang-color-5); }
+article.color-6 { --lang-color: var(--lang-color-6); }
+article.color-7 { --lang-color: var(--lang-color-7); }
+article.color-8 { --lang-color: var(--lang-color-8); }
+
+article p strong {
+    color: var(--tertiary-color); /* Define a cor para o texto em negrito (tag <strong>) */
+}
+
+article a {
+    color: var(--primary-color); /* Define a cor do link usando a variável primária */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    background-color: var(--border-color);
+    padding: 4px 8px;
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona um sublinhado quando o mouse está sobre o link */
+}
+
+.footer {
+    position: relative;
+    color: var(--tertiary-color); /* Define a cor do texto do rodapé */
+    background-color: var(--bg-color); /* Define a cor de fundo do rodapé */
+    padding: 15px 20px; /* Define o espaçamento interno do rodapé */
+    border-top: 2px solid var(--border-color);
+    font-size: 0.8rem; /* Define o tamanho da fonte do texto no rodapé */
+    text-align: center;
+}
+
+.footer-location {
+    color: #9aa0a6; /* Define a cor do texto para a localização */
+    margin-bottom: 10px; /* Adiciona uma margem inferior para separar da lista de links */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores (bolinhas) da lista */
+    display: flex; /* Ativa o layout flexbox */
+    flex-wrap: wrap; /* Permite que os itens da lista quebrem para a próxima linha se não houver espaço */
+    justify-content: center; /* Centraliza os links horizontalmente */
+    gap: 15px; /* Define um espaçamento de 15px entre cada link */
+}
+
+.footer-links a {
+    color: var(--secondary-color); /* Define a cor dos links no rodapé */
+}
+
+.footer-links a:hover {
+    color: var(--primary-color); /* Muda a cor do link quando o mouse está sobre ele */
+}
+
+@media (max-width: 768px) {
+    header { /* Inicia um bloco de regras para telas com largura máxima de 768px (tablets, celulares em paisagem) */
+        flex-direction: column; /* Organiza os itens do cabeçalho em uma coluna vertical */
+        padding: 1rem; /* Reduz o espaçamento interno do cabeçalho */
+    }
+
+    header h1 { /* Estiliza o h1 dentro do header em telas menores */
+        text-align: center; /* Centraliza o texto do título */
+        margin-bottom: 1rem; /* Adiciona uma margem inferior para separar do campo de busca */
+    }
+
+    .search-container input { /* Estiliza o campo de busca em telas menores */
+        width: 90vw; /* Define a largura como 90% da largura da tela (viewport width) */
+        font-size: 0.8rem;
+    }
+
+    main { /* Estiliza o conteúdo principal em telas menores */
+        padding: 0 1rem; /* Adiciona espaçamento lateral para não colar nas bordas da tela */
+    }
+
+    article:hover {
+        transform: none;
+        box-shadow: 4px 4px 0px 0px var(--border-color);
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 { /* Inicia um bloco de regras para telas com largura máxima de 480px (celulares em retrato) */
+        font-size: 1.2rem;
+    }
+
+    article h2 { /* Estiliza o título do artigo em telas muito pequenas */
+        font-size: 1rem;
+    }
+
+    .footer { /* Estiliza o rodapé em telas muito pequenas */
+        display: none; /* Oculta o rodapé para economizar espaço vertical */
+    }
+}
